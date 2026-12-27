@@ -1,0 +1,46 @@
+ORBIT DIAL     /     Quick guide
+
+Orbit lives in the menu bar. Look for the round gauge. Turn the Dial to wake it. If it stays disconnected, open Bluetooth settings from the menu. The report count updates each time you open the menu.
+
+GET STARTED
+
+• If the report count stays at zero while connected, use the Input Monitoring menu item and allow Orbit Dial. Quit and reopen Orbit after changing permissions.
+• Allow Orbit Dial in Accessibility for scrolling, navigation and keyboard shortcuts. Handy handles microphone access and pasting.
+• Version 1.1 uses the Orbit Dial Local Signing identity in your login keychain. When upgrading from an earlier build, remove the old Orbit Dial entry in Accessibility with the minus button, then add the installed copy from ~/Applications. Keep this signing identity for future builds.
+• Control + Option + D shows or hides the wheel. You can click a wedge directly. Click the center or right-click to dismiss.
+
+ON THE DIAL
+
+Hold to dictate with Handy. Wait for the recording indicator, speak, then release to transcribe. Orbit sends Handy’s toggle twice. Start with Handy idle and avoid using its own shortcut during a hold. If recording stays on, choose Toggle Handy.
+Change Default hold action from Orbit’s menu. Other actions run once when you hold the Dial for 0.32 seconds.
+Double-tap with the wheel closed to send Return. In ChatGPT or Claude this normally sends your message. Wait for Handy to finish pasting first. Other text fields may insert a new line.
+Tap to open the wheel. A single tap waits 0.32 seconds for a possible second tap. Turn to highlight a wedge and press to run it. Hold while the wheel or navigation is active to dismiss it.
+If selection skips, increase Ticks per step in the menu bar. Lower it if turning feels slow. Reverse rotation is optional.
+
+TURNING WITH THE WHEEL CLOSED
+
+Orbit follows the frontmost Mac app. ChatGPT and Claude start on Sessions. Other apps, including browsers, start on Scroll. All tabs in one browser share a setting.
+To change this, tap the Dial, choose Options, turn to highlight a mode and press. The checkmark marks the saved choice. The center shows which app you are changing. Each choice is saved for that app and survives restarts. Back returns to the main wheel. Hold to close without saving.
+
+Use the menu bar to reset the current app or change Default for other apps. Reset restores Sessions for either assistant and the current fallback for other apps.
+
+• Sessions in ChatGPT or Claude moves forward clockwise and backward counterclockwise.
+• Scroll moves vertically under the pointer. Pan scrolls horizontally.
+• Tabs uses Control-Tab and Control-Shift-Tab.
+• Cursor sends the right and left arrow keys.
+• Up / down sends the down and up arrow keys.
+• Zoom uses Command-= and Command-minus.
+
+Keyboard actions go to the active app. Support depends on its shortcuts.
+Navigate is a temporary list control. It leaves your saved turn action unchanged.
+
+ON THE WHEEL
+
+Clear text selects and deletes the entire focused text field, including any text you typed before dictating. One step counterclockwise from Dictate selects it. Use ⌘Z to undo in apps that support it.
+Dictate toggles Handy. Claude ⌘K opens Claude’s command palette directly from any app. Turn to highlight an entry and press to choose.
+ChatGPT and Claude bring the corresponding desktop app forward.
+New chat sends ⌘N to the last active assistant. Commands opens its ⌘K palette. ChatGPT is the initial default.
+Sessions in ChatGPT uses ⌥⌘← and ⌥⌘→ to move through sidebar items. In Claude it uses ⇧⌘[ and ⇧⌘] to switch chats, tasks or sessions in the current view. Press to finish temporary session navigation. For search, use Claude ⌘K.
+Options → Navigate sends ↑ or ↓ to the current app. Open a list or prompt first. Press sends Return, which can also submit a message or confirm an action. Hold to leave navigation without pressing Return. This leaves any underlying app dialog open.
+
+The wheel closes after 12 seconds of inactivity. Navigation ends after 15 seconds or when you switch apps. Once closed, holding runs your default action again.

@@ -1,0 +1,8 @@
+.cache/
+*.app/
+.DS_Store
+.signing-identity
+dist/
+*.key
+*.p12
+*.pem
